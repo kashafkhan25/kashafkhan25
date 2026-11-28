@@ -13,7 +13,7 @@
 
 ## About Me
 
-Cyber Security undergraduate at **Bahauddin Zakariya University, Multan (GPA 3.81)** seeking hands-on research experience in cybersecurity and emerging technologies.
+Cyber Security undergraduate at **Bahauddin Zakariya University (GPA 3.81)** seeking hands-on research experience in cybersecurity and emerging technologies.
 
 I have built Python security tools, led an 11-member CTF team, and written technical reports that are reviewed by a security engineer. I am keen to contribute to literature reviews, experimentation, software development and technical reporting under expert mentorship.
 
@@ -25,7 +25,7 @@ I have built Python security tools, led an 11-member CTF team, and written techn
 ## 🎓 Education
 
 **B.S. Cyber Security — Bahauddin Zakariya University, Multan**
-07/2025 – 06/2029 (expected) | **GPA: 3.81**
+07/2025 – 06/2029 (expected) | **GPA: 3.81 | Honhaar Scholarship, Government of Punjab**
 
 Relevant coursework: Computer Networks, Object-Oriented Programming (C++), Digital Logic Design, Software Engineering
 
@@ -42,28 +42,20 @@ Completed 18 graded tasks during a six-week program: reconnaissance, Nmap scans,
 **Python Programming Intern — Datheon, AI Systems & Automation Studio (remote) | 10/2026 – present**
 Four-week internship.
 
-**Software Intern — Arch Technologies (remote) | 2026**
-Built the User Activity Auditing System (UAAS); see Projects.
+**Cyber Security Intern — Arch Technologies (remote) | 01/10/2026 – 30/11/2026 (8 Weeks)**
+Built the User Activity Auditing System (UAAS); see Projects. Certificate + Recommendation Letter available.
 
 **Virtual Experience Programs — Forage | 07/2026**
 Mastercard: phishing-awareness campaign design and analysis. Tata Consultancy Services: identity and access management.
 
 ---
 
-## 📌 Featured Projects — From CV
+## 📌 Featured Projects — From CV Only
 
 | Project | Description | Link |
 |---|---|---|
 | **Enterprise User Activity Auditing System (UAAS)** | Python 3.12, Streamlit and Fernet encryption. A consent-based, local dashboard (127.0.0.1) that records audit metadata without collecting private content. | [GitHub →](https://github.com/kashafkhan25) |
 | **Network Sniffer** | Live packet capture project used to study TCP/IP communication. | [GitHub →](https://github.com/kashafkhan25) |
-
-### 🌐 Additional Web Projects
-
-| Project | Description | Live |
-|---|---|---|
-| **BZU-CyberCore** | AI-powered LMS for Department of Communication & Cyber Security, BZU.<br><br>**Demo Only — Test Accounts:**<br>Admin: `admin@lms.com` \| `admin123`<br>Teacher: `teacher@lms.com` \| `teacher123`<br>Student: `student@lms.com` \| `student123` | [Live →](https://cys-batch-2025-2029-22wf.vercel.app/) |
-| **Cuts & Guts Fitness Gym** | Responsive frontend website for Cuts & Guts Fitness Gym, Mian Channu, deployed on Vercel. | [Live →](https://cuts-guts-fitness-gym.vercel.app/) |
-| **PhishSentinel** | Frontend demo for phishing-alert visualization dashboard. | [Live →](https://phishsentinel-alpha.vercel.app/) |
 
 ---
 
@@ -86,8 +78,6 @@ Mastercard: phishing-awareness campaign design and analysis. Tata Consultancy Se
 ## 🛠️ Skills
 
 **Technical:** Python, C++, Linux, Nmap, Burp Suite, DVWA, Streamlit, Fernet encryption, network analysis, CTF problem solving
-
-**Web:** HTML, CSS, JavaScript, React, Vercel, Git, GitHub, VS Code
 
 **Languages:** English — Duolingo English Test: **84**
 
@@ -115,6 +105,7 @@ Mastercard: phishing-awareness campaign design and analysis. Tata Consultancy Se
 ## 📜 Certificates
 
 - **2025 Web Development — NexSkill**
+- **2026 Cyber Security Internship — Arch Technologies (01/10/2026 – 30/11/2026)**
 - **2026 Certificate of Participation — BZU Model United Nations**
 - **09/2026 HP LIFE — Professional Networking for Career Growth**
 
