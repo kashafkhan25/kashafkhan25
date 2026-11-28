@@ -1,74 +1,105 @@
 <div align="center">
 # Hey, I'm Kashaf Khan 👋
 
-**Web Developer · Cybersecurity Student · Builder**
+**Cyber Security Undergraduate · BZU Multan · Python Security Tools Builder**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khan-kashaf)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:0xkashaf@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kashafkhan25)
 
 </div>
+
 ---
 
 ## About Me
 
-I'm a **BS Cybersecurity student** at Bahauddin Zakariya University (3.88 GPA) and a self-driven web developer with **1+ year of hands-on experience** building and deploying real projects.
+Cyber Security undergraduate at **Bahauddin Zakariya University, Multan (GPA 3.81)** seeking hands-on research experience in cybersecurity and emerging technologies.
 
-I build with modern AI-assisted workflows — using tools like **Gemini, Ollama, and Stitch** in an organized, deliberate way to ship faster without sacrificing quality. My projects are deployed live on **Vercel**.
+I have built Python security tools, led an 11-member CTF team, and written technical reports that are reviewed by a security engineer. I am keen to contribute to literature reviews, experimentation, software development and technical reporting under expert mentorship.
 
-Outside of web dev, I'm currently deepening my skills in **network analysis with Wireshark** and sharpening my **C++ fundamentals** daily.
-
-**🏆 HTB Cyber Apocalypse 2026 — Team Captain | Top 11% (772 / 6744 teams)**
-**📜 Microsoft Learn Student Ambassador | Aspire Leaders Cohort 4**
+**🎓 Honhaar Scholarship, Government of Punjab**
+**🌍 Aspire Leaders Program — Aspire Institute, Cohort 4**
 
 ---
- 
-## 🛠️ Tech Stack
- 
-**Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
- 
-**Security & Research**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
- 
-**Tools & Deployment**
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
- 
-**Currently Learning**
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
- 
+
+## 🎓 Education
+
+**B.S. Cyber Security — Bahauddin Zakariya University, Multan**
+07/2025 – 06/2029 (expected) | **GPA: 3.81**
+
+Relevant coursework: Computer Networks, Object-Oriented Programming (C++), Digital Logic Design, Software Engineering
+
+**Aspire Leaders Program — Aspire Institute, Cohort 4 (2026)**
+Global leadership program; completed case work on strategic decision-making.
+
 ---
- 
-## 📌 Featured Projects
- 
+
+## 💼 Experience
+
+**Ethical Hacking Intern — TechBiz Academy (remote) | 2026 – present**
+Completed 18 graded tasks during a six-week program: reconnaissance, Nmap scans, service enumeration, vulnerability assessment, Burp Suite and DVWA. A security engineer reviews each task report.
+
+**Python Programming Intern — Datheon, AI Systems & Automation Studio (remote) | 10/2026 – present**
+Four-week internship.
+
+**Software Intern — Arch Technologies (remote) | 2026**
+Built the User Activity Auditing System (UAAS); see Projects.
+
+**Virtual Experience Programs — Forage | 07/2026**
+Mastercard: phishing-awareness campaign design and analysis. Tata Consultancy Services: identity and access management.
+
+---
+
+## 📌 Featured Projects — From CV
+
+| Project | Description | Link |
+|---|---|---|
+| **Enterprise User Activity Auditing System (UAAS)** | Python 3.12, Streamlit and Fernet encryption. A consent-based, local dashboard (127.0.0.1) that records audit metadata without collecting private content. | [GitHub →](https://github.com/kashafkhan25) |
+| **Network Sniffer** | Live packet capture project used to study TCP/IP communication. | [GitHub →](https://github.com/kashafkhan25) |
+
+### 🌐 Additional Web Projects
+
 | Project | Description | Live |
 |---|---|---|
-| **cuts-guts-fitness-gym** | A modern, responsive frontend website built for Cuts & Guts Fitness Gym in Mian Channu, Pakistan, and deployed on Vercel. | [Live →](https://cuts-guts-fitness-gym.vercel.app/) |
-| **BZU-CyberCore** | An AI-powered Learning Management System (LMS) designed for the Department of Communication & Cyber Security at Bahauddin Zakariya University.<br><br>**Demo Only — Test Accounts:**<br>**Admin:** `admin@lms.com` \| `admin123`<br>**Teacher:** `teacher@lms.com`  \| `teacher123`<br>**Student:** `student@lms.com` \| `student123` | [Live →](https://cys-batch-2025-2029-22wf.vercel.app/) |
-| **PhishSentinel** | Frontend demo for threat intelligence dashboard — shows how phishing alerts can be visualized for enterprise defense. | [Live →](https://phishsentinel-alpha.vercel.app/) |
-| **UAAS** | Consent-based activity auditor with Fernet encryption. Logs only audit metadata, not private content. | [Repo →](https://github.com/kashafkhan25) |
-| **Network Sniffer** | Python tool to capture and analyze TCP/IP packets in real time. | [Repo →](https://github.com/kashafkhan25) |
-| **BAC Tester (VSF)** | Ethical Broken Access Control tester using 2 owned accounts + Variable Swapping Framework. | [Repo →](https://github.com/kashafkhan25) |
- 
+| **BZU-CyberCore** | AI-powered LMS for Department of Communication & Cyber Security, BZU.<br><br>**Demo Only — Test Accounts:**<br>Admin: `admin@lms.com` \| `admin123`<br>Teacher: `teacher@lms.com` \| `teacher123`<br>Student: `student@lms.com` \| `student123` | [Live →](https://cys-batch-2025-2029-22wf.vercel.app/) |
+| **Cuts & Guts Fitness Gym** | Responsive frontend website for Cuts & Guts Fitness Gym, Mian Channu, deployed on Vercel. | [Live →](https://cuts-guts-fitness-gym.vercel.app/) |
+| **PhishSentinel** | Frontend demo for phishing-alert visualization dashboard. | [Live →](https://phishsentinel-alpha.vercel.app/) |
+
 ---
- 
+
+## 🏆 Competitions & Activities
+
+- **07/2026 Team Captain — The Salt Crown Rebels, Hack The Box Cyber Apocalypse 2026**
+  Led an 11-member team; ranked **772nd out of 6,744 teams**; solved **33 of 136 challenges** and scored **18,150 points**.
+
+- **2026 Participant — Red Flag CTF 2026**
+  Peshawar Pentesters Community.
+
+- **11/2026 Delegate for Jordan — BZU Model United Nations (BZUMUN-IV)**
+  United Nations Security Council.
+
+- **2026 Volunteer Tutor — BZU Hostel**
+  Helped fellow students with coding and exam preparation.
+
+---
+
+## 🛠️ Skills
+
+**Technical:** Python, C++, Linux, Nmap, Burp Suite, DVWA, Streamlit, Fernet encryption, network analysis, CTF problem solving
+
+**Web:** HTML, CSS, JavaScript, React, Vercel, Git, GitHub, VS Code
+
+**Languages:** English — Duolingo English Test: **84**
+
+---
+
 ## 📊 GitHub Stats
- 
+
 <div align="center">
 ![Kashaf's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kashafkhan25&show_icons=true&theme=dark&hide_border=true&count_private=true)
- 
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kashafkhan25&layout=compact&theme=dark&hide_border=true)
- 
+
 </div>
 
 ---
@@ -80,22 +111,15 @@ Outside of web dev, I'm currently deepening my skills in **network analysis with
 </div>
 
 ---
- 
-## 🎯 Current Focus (Summer 2026)
- 
-- 🔐 Studying **network forensics** with Wireshark
-- 💻 Daily **C++ practice** to strengthen programming fundamentals
-- 🌐 Improving **web development** skills — cleaner code, better UX
-- 📚 Preparing for **Semester 3** of BS Cybersecurity at BZU
-- 🧪 Applying for **CCRI Taiwan | CISPA Germany | KAUST | EPFL — Summer 2027**
+
+## 📜 Certificates
+
+- **2025 Web Development — NexSkill**
+- **2026 Certificate of Participation — BZU Model United Nations**
+- **09/2026 HP LIFE — Professional Networking for Career Growth**
+
 ---
- 
-## 📜 Certifications
- 
-- **Web Development** — NeXskill Institute, Arfa Tower Lahore
-- **TechBiz Program** — 10/10, 18/18 tasks completed
----
- 
+
 <div align="center">
-<sub>Open to collaboration, freelance projects, research internships, and learning opportunities. Contact: 0xkashaf@gmail.com</sub>
+<sub>Open to research internships, collaboration, and learning opportunities. Contact: 0xkashaf@gmail.com | Multan, Pakistan</sub>
 </div>
